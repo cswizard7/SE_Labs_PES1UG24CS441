@@ -11,7 +11,7 @@
 | Video before changes | `before.mp4` (plus `before_bug_evidence.png`) |
 | Video after changes | `after.mp4` |
 | Updated code | `main.py`, `game.py`, `board.py`, `requirements.txt` |
-| Chat history | `Lab4_VibeCoding_Chat_Extract.pdf` (export); full conversation link in `Lab4_Chat_History_Link.txt` |
+| Chat history | `Lab4_Chat_History_Full.pdf` (complete conversation), share link https://chatgpt.com/share/6acc7387-c810-83ec-a017-617482234f2f, and `Lab4_VibeCoding_Chat_Extract.pdf` (summary of the Lab 4 part) |
 
 ---
 
