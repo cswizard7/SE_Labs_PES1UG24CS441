@@ -1,0 +1,8 @@
+# Treat documents and media as binary: no line-ending changes, no merge markers, no text diff
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.zip binary
