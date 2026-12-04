@@ -1,0 +1,6 @@
+************* Module supplier_orders
+supplier_orders.py:81:0: C0304: Final newline missing (missing-final-newline)
+
+------------------------------------------------------------------
+Your code has been rated at 9.67/10 (previous run: 2.69/10, +6.97)
+

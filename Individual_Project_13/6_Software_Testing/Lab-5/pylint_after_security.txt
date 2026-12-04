@@ -1,0 +1,24 @@
+************* Module supplier_orders
+supplier_orders.py:5:0: C0301: Line too long (122/100) (line-too-long)
+supplier_orders.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+supplier_orders.py:6:0: C0103: Constant name "order_total" doesn't conform to UPPER_CASE naming style (invalid-name)
+supplier_orders.py:9:0: C0116: Missing function or method docstring (missing-function-docstring)
+supplier_orders.py:9:0: C0103: Function name "placeOrder" doesn't conform to snake_case naming style (invalid-name)
+supplier_orders.py:9:15: W0621: Redefining name 'conn' from outer scope (line 4) (redefined-outer-name)
+supplier_orders.py:10:4: W0603: Using the global statement (global-statement)
+supplier_orders.py:19:0: C0116: Missing function or method docstring (missing-function-docstring)
+supplier_orders.py:19:0: C0103: Function name "markReceived" doesn't conform to snake_case naming style (invalid-name)
+supplier_orders.py:19:17: W0621: Redefining name 'conn' from outer scope (line 4) (redefined-outer-name)
+supplier_orders.py:19:33: W0613: Unused argument 'remarks' (unused-argument)
+supplier_orders.py:23:0: C0116: Missing function or method docstring (missing-function-docstring)
+supplier_orders.py:23:0: C0103: Function name "notifyWarehouse" doesn't conform to snake_case naming style (invalid-name)
+supplier_orders.py:27:12: W0621: Redefining name 'conn' from outer scope (line 4) (redefined-outer-name)
+supplier_orders.py:32:0: C0116: Missing function or method docstring (missing-function-docstring)
+supplier_orders.py:32:0: C0103: Function name "pendingCount" doesn't conform to snake_case naming style (invalid-name)
+supplier_orders.py:32:17: W0621: Redefining name 'conn' from outer scope (line 4) (redefined-outer-name)
+supplier_orders.py:36:0: C0116: Missing function or method docstring (missing-function-docstring)
+supplier_orders.py:1:0: W0611: Unused import os (unused-import)
+
+------------------------------------------------------------------
+Your code has been rated at 2.69/10 (previous run: 2.41/10, +0.28)
+

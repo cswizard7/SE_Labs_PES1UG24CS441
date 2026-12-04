@@ -1,4 +1,23 @@
-# Scenario 13 — Minesweeper
+# Lab 4 — Vibe Coding: Minesweeper (Scenario 13)
+
+**Student:** Shreesh Shashidhar Athreya (PES1UG24CS441, 5H)  
+**Assigned repo:** https://github.com/SETAPESU26/13_minesweeper  
+**My fork with the fixes:** https://github.com/cswizard7/13_minesweeper
+
+## Deliverables
+
+| Deliverable | File |
+|---|---|
+| Video before changes | `before.mp4` (plus `before_bug_evidence.png`) |
+| Video after changes | `after.mp4` |
+| Updated code | `main.py`, `game.py`, `board.py`, `requirements.txt` |
+| Chat history | `Lab4_VibeCoding_Chat_Extract.pdf` (export); full conversation link in `Lab4_Chat_History_Link.txt` |
+
+---
+
+## Original task description (from the assigned repository)
+
+## Scenario 13 — Minesweeper
 
 A modular terminal Minesweeper game with hidden mines, reveal expansion, and flags.
 

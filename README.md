@@ -1,53 +1,49 @@
-# Lab 1 — Requirements Engineering & UML Use-Case Modelling
+# Software Engineering Lab — Individual Submissions
 
-**Course:** Software Engineering Lab  
-**Problem Statement:** #13 — Patient Health Record Consent Management System  
-**Domain:** Healthcare & Telemedicine  
-
-## Overview
-
-A patient-centric electronic health data gateway where patients explicitly manage granular,
-time-bound consent permissions for clinics, diagnostic labs, and consulting doctors to access
-their medical history.
-
-**Actors:** Patient, Clinic Administrator
-
-## Deliverables
-
-| File | Description |
+| | |
 |---|---|
-| `Requirements_Table.docx` | 5 Functional Requirements (FR-001–FR-005) + 2 Non-Functional Requirements (NFR-001, NFR-002) |
-| `Use_Case_Diagram.pdf` | UML Use-Case Diagram with 2 actors, 7 use cases, «include» and «extend» relationships |
-| `Use_Case_Flow.docx` | Use-Case Flow for UC-02 "Grant Consent to Clinic" — Main Success Scenario + 3 Alternate Flows |
+| **Name** | Shreesh Shashidhar Athreya |
+| **SRN** | PES1UG24CS441 |
+| **Section** | 5H |
+| **Course** | UE24CS341A — Software Engineering |
+| **Individual project** | Problem Statement #13 — Patient Health Record Consent Management System |
 
-## Requirements Summary
+This repository holds all seven individual lab submissions. Labs 4–7 were done in the
+repositories assigned to me (forked to my account); their final deliverables are also copied
+into this repository so everything can be checked from one place. The linked repositories hold
+the full commit history required by those labs.
 
-### Functional Requirements
+## Where to find each lab
 
-| ID | Description | Priority |
-|---|---|---|
-| FR-001 | Grant time-bounded consent to clinic doctors | High |
-| FR-002 | Revoke consent at any time before expiry | High |
-| FR-003 | View full consent history (active/expired/revoked) | Medium |
-| FR-004 | Clinic Admin can request record access | High |
-| FR-005 | Automated expiry notification to patient | Medium |
-
-### Non-Functional Requirements
-
-| ID | Type | Description | Priority |
+| Lab | Topic | Deliverables in this repo | Assigned repo (commit history) |
 |---|---|---|---|
-| NFR-001 | Security / Auditability | Append-only audit trail for all consent events | High |
-| NFR-002 | Security / Encryption | TLS 1.3 in transit, AES-256 at rest | High |
+| **Lab 1** | Requirements Engineering & UML Use-Case Modelling | [`1_RE/Lab-1_Submission`](Individual_Project_13/1_RE/Lab-1_Submission) | — |
+| **Lab 2** | Agile backlog & sprint simulation in Jira | [`3_Project_Creation`](Individual_Project_13/3_Project_Creation) | — |
+| **Lab 3** | Software Architecture — component diagram & justification | [`2_Architecture`](Individual_Project_13/2_Architecture) | — |
+| **Lab 4** | Vibe Coding — fix and extend Minesweeper (Scenario 13) | [`6_Software_Testing/Lab-4`](Individual_Project_13/6_Software_Testing/Lab-4) | [cswizard7/13_minesweeper](https://github.com/cswizard7/13_minesweeper) |
+| **Lab 5** | Static Code Analysis — Pylint, Bandit, Flake8 | [`6_Software_Testing/Lab-5`](Individual_Project_13/6_Software_Testing/Lab-5) | [cswizard7/L5_18_supplier_orders](https://github.com/cswizard7/L5_18_supplier_orders) |
+| **Lab 6** | Code & Branch Coverage | [`6_Software_Testing/Lab-6`](Individual_Project_13/6_Software_Testing/Lab-6) | [cswizard7/L6_L7_18_atm_withdrawal](https://github.com/cswizard7/L6_L7_18_atm_withdrawal) (`Lab 6/`) |
+| **Lab 7** | Fuzz Testing with Hypothesis | [`6_Software_Testing/Lab-7`](Individual_Project_13/6_Software_Testing/Lab-7) | [cswizard7/L6_L7_18_atm_withdrawal](https://github.com/cswizard7/L6_L7_18_atm_withdrawal) (`Lab 7/`) |
 
-## UML Use-Case Diagram Summary
+**Mini project (team):** ResiTrack — [PES-SE-TeamH14/MiniProject_TeamH14_ResiTrack](https://github.com/PES-SE-TeamH14/MiniProject_TeamH14_ResiTrack)
 
-- **Actors:** Patient, Clinic Administrator  
-- **Use Cases:** UC-01 Grant Consent, UC-02 Revoke Consent, UC-03 View Consent Log, UC-04 Request Record Access, UC-05 View Patient Record, UC-06 Notify Patient, UC-07 Log Audit Event  
-- **«include»:** Grant Consent → Log Audit Event; Revoke Consent → Log Audit Event; Request Access → Log Audit Event  
-- **«extend»:** Notify Patient --extends--> Grant Consent; Notify Patient --extends--> Request Access  
+## Repository structure
 
-## Use-Case Flow: Grant Consent to Clinic (UC-02)
+Folders follow the individual-project layout given in the GitHub submission guidelines.
 
-**Preconditions:** Patient authenticated; Clinic Admin has submitted an access request  
-**Postconditions:** Time-bounded consent token created; audit event logged; clinic notified  
-**Alternate Flows:** Patient denies request; clinic attempts access after expiry; request expires before patient responds
+```
+Individual_Project_13/
+├── 1_RE/                  FR & NFR table, RTM, use-case flow
+│   └── Lab-1_Submission/  Lab 1 deliverables + home activity
+├── 2_Architecture/        Lab 3 — component diagram + justification
+├── 3_Project_Creation/    GitHub repo screenshot + Lab 2 Jira report
+├── 4_SRS_WBS/             SRS and Work Breakdown Structure
+├── 5_GitHub_Copilot/      Copilot-generated code + screenshots
+└── 6_Software_Testing/
+    ├── Lab-4/             Vibe coding (Minesweeper)
+    ├── Lab-5/             Static code analysis
+    ├── Lab-6/             Code & branch coverage
+    └── Lab-7/             Fuzz testing
+```
+
+Each folder has its own README listing its files.
